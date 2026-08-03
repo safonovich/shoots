@@ -1,169 +1,163 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-    <title>Prime Park — план съёмки 03.08</title>
-  <style>
-      :root{
-            --bg:#101014; --card:#1a1a20; --card2:#22222a; --text:#e8e6e1; --muted:#8f8d86;
-            --v6:#d9a441; --v7:#5aa9d6; --v8:#7bc47f; --line:#2c2c34; --done:#4a4a52;
-      }
-      *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
-      body{margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:16px; line-height:1.4; padding-bottom:60px;}
-      header{position:sticky; top:0; background:rgba(16,16,20,.96); backdrop-filter:blur(8px); padding:14px 16px 10px; border-bottom:1px solid var(--line); z-index:10;}
-      h1{font-size:18px; margin:0 0 2px;}
-      .sub{color:var(--muted); font-size:13px;}
-      #progress{margin-top:8px; height:5px; background:var(--line); border-radius:3px; overflow:hidden;}
-      #bar{height:100%; width:0; background:linear-gradient(90deg,var(--v6),var(--v8)); transition:width .25s;}
-      #count{font-size:12px; color:var(--muted); margin-top:4px;}
-      .legend{display:flex; gap:8px; margin-top:8px; flex-wrap:wrap;}
-      .legend span{font-size:12px; padding:2px 8px; border-radius:10px; color:#111; font-weight:600;}
-      section{margin:14px 12px;}
-      .loc{background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden;}
-      .loc>summary{list-style:none; cursor:pointer; padding:13px 14px; font-weight:700; font-size:16px; display:flex; align-items:center; gap:8px;}
-      .loc>summary::-webkit-details-marker{display:none;}
-      .loc>summary .n{margin-left:auto; font-size:12px; color:var(--muted); font-weight:400;}
-      .hint{padding:0 14px 8px; color:var(--muted); font-size:13px;}
-      label.shot{display:flex; gap:10px; padding:11px 14px; border-top:1px solid var(--line); align-items:flex-start;}
-      label.shot input{width:22px; height:22px; flex:none; accent-color:#d9a441; margin-top:1px;}
-      .shot .b{flex:1;}
-      .shot .t{font-size:15px;}
-      .shot .d{font-size:13px; color:var(--muted); margin-top:2px;}
-      .shot.checked .t,.shot.checked .d{color:var(--done); text-decoration:line-through;}
-      .tag{display:inline-block; font-size:11px; font-weight:700; color:#111; border-radius:8px; padding:1px 6px; margin-right:6px; vertical-align:1px;}
-      .t6{background:var(--v6);} .t7{background:var(--v7);} .t8{background:var(--v8);}
-      .note{background:var(--card2); border-left:3px solid var(--v6); margin:10px 14px; padding:9px 11px; border-radius:0 9px 9px 0; font-size:13px; color:var(--muted);}
-      .script{background:var(--card2); margin:10px 14px 14px; padding:11px 13px; border-radius:10px; font-size:14px;}
-      .script b{color:var(--v8);}
-      h3.sh{font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:12px 14px 2px;}
-    </style>
-  </head>
-  <body>
-    <header>
-        <h1>Prime Park — план съёмки</h1>
-      <div class="sub">Вс 03.08 · 3 ролика · кадры сгруппированы по локациям в порядке съёмки</div>div>
-      <div class="legend">
-          <span style="background:var(--v6)">В6 · Вечер вместо встречи</span>span>
-          <span style="background:var(--v7)">В7 · Лобби-галерея</span>span>
-          <span style="background:var(--v8)">В8 · Менеджер / спорт</span>span>
-      </div>div>
-      <div id="progress"><div id="bar"></div>div></div>div>
-      <div id="count">0 / 0</div>div>
-    </header>
-  
-  <section>
-    <details class="loc" open>
-      <summary>1 · Лифт + холл <span class="n">В6 · героиня</span>span></summary>
-    <div class="hint">Героиня: торопливый образ «собиралась в город». Реквизит: сумка, телефон.</div>div>
-    <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-4</span>span>Средний · лифт открывается, выходит, на ходу закрывает сумку, поправляет вещи</div>div><div class="d">Торопливое движение · звук лифта и шагов</div>div></div>div></label>label>
-    <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-5</span>span>Крупный · подносит телефон к уху</div>div><div class="d">Титр «Алло?» · слова НЕ озвучиваем, только мимика</div>div></div>div></label>label>
-    <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-6</span>span>Крупный · слушает: встречу отменяют</div>div><div class="d">Титр: «Привет! Прости, сегодня не получится встретиться. Весь город стоит в пробках. Давай перенесём?»</div>div></div>div></label>label>
-    <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-7</span>span>Крупный анфас · улыбается</div>div><div class="d">Титр: «Конечно, без проблем» · перелом настроения — снять искренне</div>div></div>div></label>label>
-    </details>details>
-  </section>
-  
-  <section>
-  <details class="loc" open>
-  <summary>2 · Лобби, зона отдыха <span class="n">В7 + В8-старт</span>span></summary>
-  <div class="hint">Свет и звук ставим один раз — снимаем всю говорящую голову В7 подряд, потом детали.</div>div>
-  <h3 class="sh">Говорящая голова (девушка на диване)</h3>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-1</span>span>Дальний · сидит на диване, взгляд вбок, рассматривает лобби</div>div><div class="d">«Что я больше всего люблю в Prime Park? Наверное…»</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-3</span>span>Средний · говорящая голова</div>div><div class="d">«Лобби больше напоминает галерею, чем входную группу»</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-5</span>span>Средний · проводит рукой по дивану/подушке</div>div><div class="d">«Всё продумано до мелочей…» · титр: HR-пена и латекс, обивка Alcantara</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-8</span>span>Средний · говорящая голова</div>div><div class="d">«Кажется, каждая деталь живёт своей историей»</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-9</span>span>Дальний · снова взгляд вбок (финал, зеркалит кадр 1)</div>div><div class="d">«…всё складывается в единый образ, в который невозможно не влюбиться»</div>div></div>div></label>label>
-  <h3 class="sh">Детали лобби (крупняки)</h3>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-4</span>span>Крупный · арт-объекты</div>div><div class="d">Панно из латунных кругов, Персей с головой Медузы, Аполлон Бельведерский — подписать титрами</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-6</span>span>Крупный · подставки для зонтов Ralph Lauren</div>div><div class="d">«Всё сделано на 100%, даже если никто не заметит»</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-7</span>span>Средний · цветочные композиции в итальянских вазах</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-10</span>span>Средний · лобби в целом (финальный кадр)</div>div><div class="d">Титр: «Prime Park. Искусство в деталях.»</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-2</span>span>Общие планы лобби для перебивки (в т.ч. сверху, если есть точка)</div>div></div>div></label>label>
-  <h3 class="sh">В8 — вариант «менеджер в лобби»</h3>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t8">В8-1</span>span>Средний · менеджер прямо в камеру, уверенная улыбка (00–05)</div>div><div class="d">«Энергия — это валюта успеха. И здесь, в Prime Park, для неё созданы идеальные условия» · можно снять и в парке — выбрать по свету</div>div></div>div></label>label>
-  </details>details>
-  </section>
-  
-  <section>
-  <details class="loc" open>
-  <summary>3 · Выход из лобби <span class="n">В6</span>span></summary>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-8</span>span>Средний со стороны · девушка выходит из лобби</div>div><div class="d">Начало «тёплой» части: с этого кадра — стабилизатор, тёплые тона, планы 2–4 сек</div>div></div>div></label>label>
-  </details>details>
-  </section>
-  
-  <section>
-  <details class="loc" open>
-  <summary>4 · Веранда «Конг» <span class="n">В6 · ужин/чай</span>span></summary>
-  <div class="hint">Реквизит: чай. Проверить наушники в ушах героини до кадра 11!</div>div>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-9</span>span>Дальний · заходит на веранду Конг</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-10</span>span>Средний · пьёт чай</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-11</span>span>Крупный · вытаскивает наушники из ушей</div>div><div class="d">Звуковой перелом: музыка стоп → фонтаны, птицы, шелест. Записать чистый атмос парка!</div>div></div>div></label>label>
-  </details>details>
-  </section>
-  
-  <section>
-  <details class="loc" open>
-  <summary>5 · Приватный парк <span class="n">В6 финал + В8 + b-roll</span>span></summary>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-12</span>span>Дальний со спины · идёт по парку (финал)</div>div><div class="d">Титр: «Пока город торопится, здесь можно никуда не спешить» · стаб, длинный план</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t8">В8-3</span>span>Менеджер · уверенная прогулка по парку (15–25)</div>div><div class="d">В конце — лёгкая остановка и прямой взгляд в камеру. Текст под кадром — см. озвучку ниже</div>div></div>div></label>label>
-  <h3 class="sh">B-roll (закрывает В6-подсъёмы + В7-2 + В8 перебивку)</h3>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t">Отражение фасадов в воде</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t">Работа фонтанов</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t">Архитектура снизу вверх — героический ракурс башен</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t">Симметрия дорожек и ландшафта</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t">Шаги по парку (ноги крупно)</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t">Линии фасадов на фоне неба</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t">🎙 Атмос парка · 30–60 сек чистого звука</div>div><div class="d">Фонтан, птицы, шелест — без разговоров рядом. Нужен для звукового перелома В6-11 (наушники)</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t">Красивые фасады динамично / слоу-мо (для В8)</div>div></div>div></label>label>
-  <div class="script"><b>Озвучка В8 (менеджеру выучить):</b><br>
-  «Энергия — это валюта успеха. И здесь, в Prime Park, для неё созданы идеальные условия. В шаговой доступности — спортивный кластер ЦСКА, ВТБ Арена, «Мегаспорт», теннисная школа «Динамо». Совсем скоро откроются Центральный ипподром и новая ледовая арена ЦСКА. Также в квартале появится Prime Fitness: бассейн 25 метров, зал TechnoGym, зоны единоборств и йоги, СПА с хамамом и сауной. Подробности — на личной встрече. Ваш Prime Park.»</div>div>
-  </details>details>
-  </section>
-  
-  <section>
-  <details class="loc" open>
-  <summary>6 · Москва / внешка <span class="n">снять по пути — или ИИ</span>span></summary>
-  <div class="hint">По сценарию все кадры Москвы — вечером. Галочка = снято живьём; что не успеем — генерим ИИ / берём стоки на посте.</div>div>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-1</span>span>Дальний · вечерняя Ленинградка, плотный поток машин</div>div><div class="d">Громкий шум, сигналы · холодный цвет, много движения</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-2</span>span>Средний · из салона машины, навигатор весь багровый</div>div><div class="d">Гул машин, чуть приглушённый (съёмка изнутри)</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-3</span>span>Крупный · мигает красный светофор</div>div><div class="d">Машины сигналят на фоне</div>div></div>div></label>label>
-  <label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t8">В8-2</span>span>B-roll · парк «Динамо» / Петровский парк, красивые фасады</div>div><div class="d">Можно слоу-мо · перебивка на слова про спортивный кластер (05–15)</div>div></div>div></label>label>
-  </details>details>
-  </section>
-  
-  <section>
-  <div class="note"><b>Стиль В6:</b> Москва-часть (ИИ) — быстрый монтаж, холодный цвет, шум. Prime Park-часть — тёплые оттенки, стабилизатор, длинные планы 2–4 сек.</div>div>
-  <div class="note"><b>Чек перед выездом:</b> стабилизатор · петлички для В7/В8 · рекордер для атмоса парка · телефон и наушники героини · чай для веранды · согласованный доступ в лобби и лифт.</div>div>
-  <div class="note">✅ Галочки автосохраняются в браузере. Добавь страницу на экран «Домой» — будет как приложение.</div>div>
-  </section>
-  
-  <script>
-    const boxes=[...document.querySelectorAll('input[type=checkbox]')];
-    const bar=document.getElementById('bar'), count=document.getElementById('count');
-    const KEY='primepark-0308';
-    function save(){
-        try{localStorage.setItem(KEY, boxes.map(b=>b.checked?1:0).join(''));}catch(e){}
-    }
-    function restore(){
-        try{
-              const s=localStorage.getItem(KEY);
-              if(s) boxes.forEach((b,i)=>{b.checked=s[i]==='1'; b.closest('.shot').classList.toggle('checked',b.checked);});
-        }catch(e){}
-    }
-    function upd(){
-        const done=boxes.filter(b=>b.checked).length;
-        bar.style.width=(100*done/boxes.length)+'%';
-        count.textContent=done+' / '+boxes.length;
-    }
-    boxes.forEach(b=>b.addEventListener('change',()=>{b.closest('.shot').classList.toggle('checked',b.checked);upd();save();}));
-    restore();
-    upd();
-  </script>
-  </body>
-</html>html>
-  </script></b></b></summary></summary>
-  </section></h1>
-    </header>
-  </body>
-  </style></title>
-  </head>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Prime Park — план съёмки 03.08</title>
+<style>
+  :root{
+    --bg:#101014; --card:#1a1a20; --card2:#22222a; --text:#e8e6e1; --muted:#8f8d86;
+    --v6:#d9a441; --v7:#5aa9d6; --v8:#7bc47f; --line:#2c2c34; --done:#4a4a52;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+  body{margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:16px; line-height:1.4; padding-bottom:60px;}
+  header{position:sticky; top:0; background:rgba(16,16,20,.96); backdrop-filter:blur(8px); padding:14px 16px 10px; border-bottom:1px solid var(--line); z-index:10;}
+  h1{font-size:18px; margin:0 0 2px;}
+  .sub{color:var(--muted); font-size:13px;}
+  #progress{margin-top:8px; height:5px; background:var(--line); border-radius:3px; overflow:hidden;}
+  #bar{height:100%; width:0; background:linear-gradient(90deg,var(--v6),var(--v8)); transition:width .25s;}
+  #count{font-size:12px; color:var(--muted); margin-top:4px;}
+  .legend{display:flex; gap:8px; margin-top:8px; flex-wrap:wrap;}
+  .legend span{font-size:12px; padding:2px 8px; border-radius:10px; color:#111; font-weight:600;}
+  section{margin:14px 12px;}
+  .loc{background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden;}
+  .loc>summary{list-style:none; cursor:pointer; padding:13px 14px; font-weight:700; font-size:16px; display:flex; align-items:center; gap:8px;}
+  .loc>summary::-webkit-details-marker{display:none;}
+  .loc>summary .n{margin-left:auto; font-size:12px; color:var(--muted); font-weight:400;}
+  .hint{padding:0 14px 8px; color:var(--muted); font-size:13px;}
+  label.shot{display:flex; gap:10px; padding:11px 14px; border-top:1px solid var(--line); align-items:flex-start;}
+  label.shot input{width:22px; height:22px; flex:none; accent-color:#d9a441; margin-top:1px;}
+  .shot .b{flex:1;}
+  .shot .t{font-size:15px;}
+  .shot .d{font-size:13px; color:var(--muted); margin-top:2px;}
+  .shot.checked .t,.shot.checked .d{color:var(--done); text-decoration:line-through;}
+  .tag{display:inline-block; font-size:11px; font-weight:700; color:#111; border-radius:8px; padding:1px 6px; margin-right:6px; vertical-align:1px;}
+  .t6{background:var(--v6);} .t7{background:var(--v7);} .t8{background:var(--v8);}
+  .note{background:var(--card2); border-left:3px solid var(--v6); margin:10px 14px; padding:9px 11px; border-radius:0 9px 9px 0; font-size:13px; color:var(--muted);}
+  .script{background:var(--card2); margin:10px 14px 14px; padding:11px 13px; border-radius:10px; font-size:14px;}
+  .script b{color:var(--v8);}
+  h3.sh{font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:12px 14px 2px;}
+</style>
+</head>
+<body>
+<header>
+  <h1>Prime Park — план съёмки</h1>
+  <div class="sub">Вс 03.08 · 3 ролика · кадры сгруппированы по локациям в порядке съёмки</div>
+  <div class="legend">
+    <span style="background:var(--v6)">В6 · Вечер вместо встречи</span>
+    <span style="background:var(--v7)">В7 · Лобби-галерея</span>
+    <span style="background:var(--v8)">В8 · Менеджер / спорт</span>
+  </div>
+  <div id="progress"><div id="bar"></div></div>
+  <div id="count">0 / 0</div>
+</header>
+
+<section>
+<details class="loc" open>
+<summary>1 · Лифт + холл <span class="n">В6 · героиня</span></summary>
+<div class="hint">Героиня: торопливый образ «собиралась в город». Реквизит: сумка, телефон.</div>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-4</span>Средний · лифт открывается, выходит, на ходу закрывает сумку, поправляет вещи</div><div class="d">Торопливое движение · звук лифта и шагов</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-5</span>Крупный · подносит телефон к уху</div><div class="d">Титр «Алло?» · слова НЕ озвучиваем, только мимика</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-6</span>Крупный · слушает: встречу отменяют</div><div class="d">Титр: «Привет! Прости, сегодня не получится встретиться. Весь город стоит в пробках. Давай перенесём?»</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-7</span>Крупный анфас · улыбается</div><div class="d">Титр: «Конечно, без проблем» · перелом настроения — снять искренне</div></div></label>
+</details>
+</section>
+
+<section>
+<details class="loc" open>
+<summary>2 · Лобби, зона отдыха <span class="n">В7 + В8-старт</span></summary>
+<div class="hint">Свет и звук ставим один раз — снимаем всю говорящую голову В7 подряд, потом детали.</div>
+<h3 class="sh">Говорящая голова (девушка на диване)</h3>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-1</span>Дальний · сидит на диване, взгляд вбок, рассматривает лобби</div><div class="d">«Что я больше всего люблю в Prime Park? Наверное…»</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-3</span>Средний · говорящая голова</div><div class="d">«Лобби больше напоминает галерею, чем входную группу»</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-5</span>Средний · проводит рукой по дивану/подушке</div><div class="d">«Всё продумано до мелочей…» · титр: HR-пена и латекс, обивка Alcantara</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-8</span>Средний · говорящая голова</div><div class="d">«Кажется, каждая деталь живёт своей историей»</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-9</span>Дальний · снова взгляд вбок (финал, зеркалит кадр 1)</div><div class="d">«…всё складывается в единый образ, в который невозможно не влюбиться»</div></div></label>
+<h3 class="sh">Детали лобби (крупняки)</h3>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-4</span>Крупный · арт-объекты</div><div class="d">Панно из латунных кругов, Персей с головой Медузы, Аполлон Бельведерский — подписать титрами</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-6</span>Крупный · подставки для зонтов Ralph Lauren</div><div class="d">«Всё сделано на 100%, даже если никто не заметит»</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-7</span>Средний · цветочные композиции в итальянских вазах</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-10</span>Средний · лобби в целом (финальный кадр)</div><div class="d">Титр: «Prime Park. Искусство в деталях.»</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t7">В7-2</span>Общие планы лобби для перебивки (в т.ч. сверху, если есть точка)</div></div></label>
+<h3 class="sh">В8 — вариант «менеджер в лобби»</h3>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t8">В8-1</span>Средний · менеджер прямо в камеру, уверенная улыбка (00–05)</div><div class="d">«Энергия — это валюта успеха. И здесь, в Prime Park, для неё созданы идеальные условия» · можно снять и в парке — выбрать по свету</div></div></label>
+</details>
+</section>
+
+<section>
+<details class="loc" open>
+<summary>3 · Выход из лобби <span class="n">В6</span></summary>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-8</span>Средний со стороны · девушка выходит из лобби</div><div class="d">Начало «тёплой» части: с этого кадра — стабилизатор, тёплые тона, планы 2–4 сек</div></div></label>
+</details>
+</section>
+
+<section>
+<details class="loc" open>
+<summary>4 · Веранда «Конг» <span class="n">В6 · ужин/чай</span></summary>
+<div class="hint">Реквизит: чай. Проверить наушники в ушах героини до кадра 11!</div>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-9</span>Дальний · заходит на веранду Конг</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-10</span>Средний · пьёт чай</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-11</span>Крупный · вытаскивает наушники из ушей</div><div class="d">Звуковой перелом: музыка стоп → фонтаны, птицы, шелест. Записать чистый атмос парка!</div></div></label>
+</details>
+</section>
+
+<section>
+<details class="loc" open>
+<summary>5 · Приватный парк <span class="n">В6 финал + В8 + b-roll</span></summary>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-12</span>Дальний со спины · идёт по парку (финал)</div><div class="d">Титр: «Пока город торопится, здесь можно никуда не спешить» · стаб, длинный план</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t8">В8-3</span>Менеджер · уверенная прогулка по парку (15–25)</div><div class="d">В конце — лёгкая остановка и прямой взгляд в камеру. Текст под кадром — см. озвучку ниже</div></div></label>
+<h3 class="sh">B-roll (закрывает В6-подсъёмы + В7-2 + В8 перебивку)</h3>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t">Отражение фасадов в воде</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t">Работа фонтанов</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t">Архитектура снизу вверх — героический ракурс башен</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t">Симметрия дорожек и ландшафта</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t">Шаги по парку (ноги крупно)</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t">Линии фасадов на фоне неба</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t">🎙 Атмос парка · 30–60 сек чистого звука</div><div class="d">Фонтан, птицы, шелест — без разговоров рядом. Нужен для звукового перелома В6-11 (наушники)</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t">Красивые фасады динамично / слоу-мо (для В8)</div></div></label>
+<div class="script"><b>Озвучка В8 (менеджеру выучить):</b><br>
+«Энергия — это валюта успеха. И здесь, в Prime Park, для неё созданы идеальные условия. В шаговой доступности — спортивный кластер ЦСКА, ВТБ Арена, «Мегаспорт», теннисная школа «Динамо». Совсем скоро откроются Центральный ипподром и новая ледовая арена ЦСКА. Также в квартале появится Prime Fitness: бассейн 25 метров, зал TechnoGym, зоны единоборств и йоги, СПА с хамамом и сауной. Подробности — на личной встрече. Ваш Prime Park.»</div>
+</details>
+</section>
+
+<section>
+<details class="loc" open>
+<summary>6 · Москва / внешка <span class="n">снять по пути — или ИИ</span></summary>
+<div class="hint">По сценарию все кадры Москвы — вечером. Галочка = снято живьём; что не успеем — генерим ИИ / берём стоки на посте.</div>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-1</span>Дальний · вечерняя Ленинградка, плотный поток машин</div><div class="d">Громкий шум, сигналы · холодный цвет, много движения</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-2</span>Средний · из салона машины, навигатор весь багровый</div><div class="d">Гул машин, чуть приглушённый (съёмка изнутри)</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t6">В6-3</span>Крупный · мигает красный светофор</div><div class="d">Машины сигналят на фоне</div></div></label>
+<label class="shot"><input type="checkbox"><div class="b"><div class="t"><span class="tag t8">В8-2</span>B-roll · парк «Динамо» / Петровский парк, красивые фасады</div><div class="d">Можно слоу-мо · перебивка на слова про спортивный кластер (05–15)</div></div></label>
+</details>
+</section>
+
+<section>
+<div class="note"><b>Стиль В6:</b> Москва-часть (ИИ) — быстрый монтаж, холодный цвет, шум. Prime Park-часть — тёплые оттенки, стабилизатор, длинные планы 2–4 сек.</div>
+<div class="note"><b>Чек перед выездом:</b> стабилизатор · петлички для В7/В8 · рекордер для атмоса парка · телефон и наушники героини · чай для веранды · согласованный доступ в лобби и лифт.</div>
+<div class="note">✅ Галочки автосохраняются в браузере. Добавь страницу на экран «Домой» — будет как приложение.</div>
+</section>
+
+<script>
+const boxes=[...document.querySelectorAll('input[type=checkbox]')];
+const bar=document.getElementById('bar'), count=document.getElementById('count');
+const KEY='primepark-0308';
+function save(){
+  try{localStorage.setItem(KEY, boxes.map(b=>b.checked?1:0).join(''));}catch(e){}
+}
+function restore(){
+  try{
+    const s=localStorage.getItem(KEY);
+    if(s) boxes.forEach((b,i)=>{b.checked=s[i]==='1'; b.closest('.shot').classList.toggle('checked',b.checked);});
+  }catch(e){}
+}
+function upd(){
+  const done=boxes.filter(b=>b.checked).length;
+  bar.style.width=(100*done/boxes.length)+'%';
+  count.textContent=done+' / '+boxes.length;
+}
+boxes.forEach(b=>b.addEventListener('change',()=>{b.closest('.shot').classList.toggle('checked',b.checked);upd();save();}));
+restore();
+upd();
+</script>
+</body>
+</html>
